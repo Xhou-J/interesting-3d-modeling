@@ -1,13 +1,11 @@
 # 有趣的 3D 建模项目汇总
 
-一组用 Blender 做的三维作品：从史料里的园林，到可以从地面一路看到穹顶的哥特式建筑。
+用 Blender 做的三维作品。每个项目单独成目录，从项目页可以看预览、打开图册和下载成品。
 
-| 作品 | 看点 |
-| --- | --- |
-| [圆明三园](yuanmingyuan/) | 圆明园、长春园、绮春园；三园格局与 14 组建筑 |
-| [科隆大教堂](cologne-cathedral/) | 双塔、西门、飞扶壁、中殿和唱诗席 |
-| [巴塞罗那圣家堂](sagrada-familia/) | 诞生面、树状柱、彩窗与穹顶 |
+| 作品 | 看什么 | 图册 |
+| --- | --- | --- |
+| [圆明三园](yuanmingyuan/) | 三园格局、14 组建筑、毁前景观的史料推演 | [《廿四镜》PDF](https://github.com/Xhou-J/interesting-3d-modeling/releases/download/v2.1/Yuanmingyuan-24-Views.pdf) |
+| [科隆大教堂](cologne-cathedral/) | 双塔、西门、飞扶壁、中殿与唱诗席 | [中文图册 PDF](https://github.com/Xhou-J/interesting-3d-modeling/releases/download/cathedrals-v1/Domwerk_Atlas_ZH.pdf) |
+| [巴塞罗那圣家堂](sagrada-familia/) | 诞生面、受难面、树状柱与彩窗穹顶 | [五镜图册 PDF](https://github.com/Xhou-J/interesting-3d-modeling/releases/download/cathedrals-v1/SF_Public_Atlas_ZH.pdf) |
 
-各目录有项目说明、预览和适用范围。较大的工程文件放在 [Releases](https://github.com/Xhou-J/interesting-3d-modeling/releases)，不塞进 Git 提交历史。圆明园 [v2.1](https://github.com/Xhou-J/interesting-3d-modeling/releases/tag/v2.1) 及其原附件仍保留。
-
-这些是独立的建筑可视化作品，不是官方测绘或修缮方案。公开展示并不代表对建筑、参考资料或第三方素材授予新的许可。
+大文件集中放在 [Releases](https://github.com/Xhou-J/interesting-3d-modeling/releases)。圆明园 [v2.1](https://github.com/Xhou-J/interesting-3d-modeling/releases/tag/v2.1) 与原下载附件完整保留。作品是独立可视化，不是官方测绘或修缮方案，也不随公开展示另行授予第三方素材的再使用许可。

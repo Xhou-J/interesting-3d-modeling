@@ -1,27 +1,27 @@
 # 圆明三园 · 3D 历史复原
 
-以约十九世纪中叶、1860 年焚毁前的圆明园为目标时段，重建圆明园、长春园、绮春园的总体景观，并细化 14 组建筑。园林、水系、道路和建筑置于同一可编辑的 Blender 场景内。此项目是基于史料的可视化推演，不是官方测绘或考古复建成果，也没有逐栋重建历史上的全部建筑。
+[← 返回作品集](../)
+
+## 项目简介
+
+以十九世纪中叶、1860 年焚毁前为目标时段，呈现圆明园、长春园、绮春园的总体景观，并细化 14 组建筑。园林、水系、道路和建筑在同一可编辑场景中。这里展示目前公开的 v2.1，不是逐栋测绘。
+
+## 作品预览
 
 ![圆明三园 24 景总览](gallery.jpg)
 
-## 下载
+## 图册与下载
 
-在 [v2.1 发布页](https://github.com/Xhou-J/interesting-3d-modeling/releases/tag/v2.1) 选择需要的文件。大文件不放进 Git 提交历史。
-
-| 文件 | 内容 |
+| 内容 | 下载 |
 | --- | --- |
-| `Yuanmingyuan.blend` | 全园可编辑工程，176.4 MB |
-| `Yuanmingyuan-24-Renders-and-Docs.zip` | 24 张原尺寸 2K–4K PNG、四份图册和索引等，195.9 MB |
-| `Yuanmingyuan-14-GLB-Models.zip` | 14 组独立建筑模型、正投影与说明，67.3 MB |
-| `Yuanmingyuan-24-Views.pdf` | 《廿四镜》独立图册，30.9 MB；渲染包内已有 |
-| `SHA256SUMS.txt` | 下载文件的 SHA-256 校验值 |
+| 24 景中文图册 | [《廿四镜》PDF](https://github.com/Xhou-J/interesting-3d-modeling/releases/download/v2.1/Yuanmingyuan-24-Views.pdf) |
+| 原尺寸渲染和资料 | [24 张 PNG 与图册索引 ZIP](https://github.com/Xhou-J/interesting-3d-modeling/releases/download/v2.1/Yuanmingyuan-24-Renders-and-Docs.zip) |
+| 可编辑工程 | [全园 Blender 工程](https://github.com/Xhou-J/interesting-3d-modeling/releases/download/v2.1/Yuanmingyuan.blend) |
+| 建筑单体 | [14 组 GLB、正投影和说明 ZIP](https://github.com/Xhou-J/interesting-3d-modeling/releases/download/v2.1/Yuanmingyuan-14-GLB-Models.zip) |
+| 完整版本 | [v2.1 发布页](https://github.com/Xhou-J/interesting-3d-modeling/releases/tag/v2.1) · [SHA-256 校验文件](SHA256SUMS.txt) |
 
-## 使用
+## 资料与范围
 
-在 Blender 4.3.2 中打开 `Yuanmingyuan.blend`，按小键盘 0 进入相机视图。时间线用于切换 24 个机位，并非已渲染的动画：第 1 帧为全园、第 6 帧为方壶胜境、第 8 帧为大水法、第 20 帧为正觉寺。环境光资源已打包。只想查看某组建筑，可从 GLB 包中解压并导入对应文件。
+[图据索引](图据索引.md) · [图据与推演分层](图据与推演分层.csv) · [十四组定位](十四组定位与范围.csv) · [复原范围说明](复原范围与核验说明.txt) · [机位与成片](机位与成片.csv) · [Blender 导览](导览_2.1.txt)。
 
-## 史料与适用范围
-
-- [图据索引](图据索引.md)与[图据和推演分层](图据与推演分层.csv)区分档案、研究性复原与画面推演。
-- [复原范围和核验说明](复原范围与核验说明.txt)、[十四组定位](十四组定位与范围.csv)、[成片索引](机位与成片.csv)可供逐项查阅。
-- 天光采用 Poly Haven 的 *Rustig Koppie (Pure Sky)*（CC0）；匾额和图册字体来源见图据索引。未随仓库打包外部史料原件。公开下载不等于另行授予开源许可；第三方素材仍按各自许可使用。
+工程适用 Blender 4.3.2。小键盘 0 进入相机视图，时间线用于切换 24 个静态机位。天光采用 Poly Haven 的 *Rustig Koppie (Pure Sky)*（CC0）。未随仓库打包外部史料原件。

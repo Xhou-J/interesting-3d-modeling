@@ -1,6 +1,12 @@
 # 巴塞罗那圣家堂 · Sagrada Família
 
-根据公开资料制作的独立 Blender 可视化，建筑设计始于 Antoni Gaudí 及其后续团队。项目最值得看的是中殿内的树状柱：分支托起穹顶，红橙和蓝绿两侧光线在柱间相遇。
+[← 返回作品集](../)
+
+## 项目简介
+
+依据公开资料制作的独立三维作品。建筑始于 Antoni Gaudí，后续设计与建造由历代建筑师和工匠推进。模型表现已建与在建部分，重点是门廊、树状柱及中殿彩光。
+
+## 作品预览
 
 ![圣家堂外观](exterior.jpg)
 
@@ -8,6 +14,15 @@
 | --- | --- |
 | [![圣家堂中殿](nave.jpg)](nave.jpg) | [![圣家堂仰顶](vaults.jpg)](vaults.jpg) |
 
-本目录为公开图像展览，不提供可编辑的建筑复刻或重建脚本。模型区分已建部分和在建区域；现代窗花、雕塑和马赛克作原创概括，并无意复制原作细节。图片是原创三维渲染，并非实拍、扫描或官方图片。
+## 图册与下载
 
-建筑参考：[圣家堂基金会施工史](https://sagradafamilia.org/en/history-of-the-temple)。非官方制作，非测绘复刻。
+| 内容 | 下载 |
+| --- | --- |
+| 五镜中文版公开图册 | [全景、诞生面、中殿、受难面、穹顶 PDF](https://github.com/Xhou-J/interesting-3d-modeling/releases/download/cathedrals-v1/SF_Public_Atlas_ZH.pdf) |
+| 原尺寸渲染 | [五张原生 PNG ZIP](https://github.com/Xhou-J/interesting-3d-modeling/releases/download/cathedrals-v1/SF_Five_Original_Renders.zip) |
+| 可编辑工程 | 涉及现代建筑设计，公开再分发许可未确认，本目录只发行图像。 |
+| 发布校验 | [SHA-256](https://github.com/Xhou-J/interesting-3d-modeling/releases/download/cathedrals-v1/Cathedrals-SHA256SUMS.txt) |
+
+## 资料与范围
+
+参考：[圣家堂基金会施工史](https://sagradafamilia.org/en/history-of-the-temple)。彩窗、雕塑和马赛克作原创概括，画面为原创 Blender / Cycles 渲染，并非实拍、扫描或官方图片。非官方测绘。
