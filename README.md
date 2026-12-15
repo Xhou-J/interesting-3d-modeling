@@ -4,8 +4,8 @@
 
 | 作品 | 看什么 | 图册 |
 | --- | --- | --- |
-| [圆明三园](yuanmingyuan/) | 三园格局、14 组建筑、毁前景观的史料推演 | [《廿四镜》PDF](https://github.com/Xhou-J/interesting-3d-modeling/releases/download/v2.1/Yuanmingyuan-24-Views.pdf) |
+| [圆明三园](yuanmingyuan/) | 三园格局、14 组建筑、毁前景观的史料推演 | [V4 图册 PDF](https://github.com/Xhou-J/interesting-3d-modeling/releases/download/yuanmingyuan-v4/Yuanmingyuan-V4-Atlas.pdf) |
 | [科隆大教堂](cologne-cathedral/) | 双塔、西门、飞扶壁、中殿与唱诗席 | [中文图册 PDF](https://github.com/Xhou-J/interesting-3d-modeling/releases/download/cathedrals-v1/Domwerk_Atlas_ZH.pdf) |
 | [巴塞罗那圣家堂](sagrada-familia/) | 诞生面、受难面、树状柱与彩窗穹顶 | [五镜图册 PDF](https://github.com/Xhou-J/interesting-3d-modeling/releases/download/cathedrals-v1/SF_Public_Atlas_ZH.pdf) |
 
-大文件集中放在 [Releases](https://github.com/Xhou-J/interesting-3d-modeling/releases)。圆明园 [v2.1](https://github.com/Xhou-J/interesting-3d-modeling/releases/tag/v2.1) 与原下载附件完整保留。作品是独立可视化，不是官方测绘或修缮方案，也不随公开展示另行授予第三方素材的再使用许可。
+大文件集中放在 [Releases](https://github.com/Xhou-J/interesting-3d-modeling/releases)。圆明园 [V4 精修版](https://github.com/Xhou-J/interesting-3d-modeling/releases/tag/yuanmingyuan-v4) 已收录，旧 [v2.1](https://github.com/Xhou-J/interesting-3d-modeling/releases/tag/v2.1) 与原下载附件完整保留。作品是独立可视化，不是官方测绘或修缮方案，也不随公开展示另行授予第三方素材的再使用许可。
