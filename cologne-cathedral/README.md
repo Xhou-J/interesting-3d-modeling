@@ -6,7 +6,17 @@
 
 依据公开建筑资料制作的独立 Blender 重建。重点是西门层层内收的尖拱、双层飞扶壁，以及从中殿通往唱诗席的纵深。
 
-## 作品预览
+## 最新精修版
+
+| 内容 | 下载 |
+| --- | --- |
+| R4 图册 | [五视角精修对照 PDF](https://github.com/Xhou-J/interesting-3d-modeling/releases/download/cathedrals-r4-r3/Domwerk_R4_AB_Camera_Comparisons.pdf) |
+| R4 原尺寸渲染 | [五张原生 PNG ZIP](https://github.com/Xhou-J/interesting-3d-modeling/releases/download/cathedrals-r4-r3/Domwerk_R4_Native_PNG.zip) |
+| R4 可编辑工程 | [Blender 工程](https://github.com/Xhou-J/interesting-3d-modeling/releases/download/cathedrals-r4-r3/Koelner_Dom_R4.blend) |
+| R4 参数化源文件 | [源包 ZIP](https://github.com/Xhou-J/interesting-3d-modeling/releases/download/cathedrals-r4-r3/Domwerk_R4_Sources.zip) |
+| 发布校验 | [GitHub 发布页及 SHA-256](https://github.com/Xhou-J/interesting-3d-modeling/releases/tag/cathedrals-r4-r3) |
+
+## 作品预览（早期版）
 
 ![科隆大教堂外观](exterior.jpg)
 
@@ -14,7 +24,7 @@
 | --- | --- |
 | [![飞扶壁](buttresses.jpg)](buttresses.jpg) | [![中殿](nave.jpg)](nave.jpg) |
 
-## 图册与下载
+## 历史版本下载
 
 | 内容 | 下载 |
 | --- | --- |
