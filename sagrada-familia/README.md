@@ -6,7 +6,17 @@
 
 依据公开资料制作的独立三维作品。建筑始于 Antoni Gaudí，后续设计与建造由历代建筑师和工匠推进。模型表现已建与在建部分，重点是门廊、树状柱及中殿彩光。
 
-## 作品预览
+## 最新精修版
+
+| 内容 | 下载 |
+| --- | --- |
+| R3 公开图册 | [五镜中文版 PDF](https://github.com/Xhou-J/interesting-3d-modeling/releases/download/cathedrals-r4-r3/Sagrada-R3-Public-Atlas.pdf) |
+| R3 原尺寸渲染 | [五张原生 PNG ZIP](https://github.com/Xhou-J/interesting-3d-modeling/releases/download/cathedrals-r4-r3/Sagrada-R3-Native-PNG.zip) |
+| 发布校验 | [GitHub 发布页及 SHA-256](https://github.com/Xhou-J/interesting-3d-modeling/releases/tag/cathedrals-r4-r3) |
+
+只公开图像和图册；未确认公开再分发权利的编辑工程及源资料不发布。
+
+## 作品预览（早期版）
 
 ![圣家堂外观](exterior.jpg)
 
@@ -14,7 +24,7 @@
 | --- | --- |
 | [![圣家堂中殿](nave.jpg)](nave.jpg) | [![圣家堂仰顶](vaults.jpg)](vaults.jpg) |
 
-## 图册与下载
+## 历史版本下载
 
 | 内容 | 下载 |
 | --- | --- |
